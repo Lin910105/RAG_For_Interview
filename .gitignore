@@ -1,0 +1,6 @@
+.env
+groqAPIKeys.txt
+venv/
+__pycache__/
+*.pyc
+.claude/
